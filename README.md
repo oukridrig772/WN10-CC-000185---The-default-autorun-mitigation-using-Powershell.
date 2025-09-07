@@ -1,0 +1,1 @@
+# WN10-CC-000185---The-default-autorun-mitigation-using-Powershell.
